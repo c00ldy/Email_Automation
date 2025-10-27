@@ -1,5 +1,12 @@
 # Email Automation Script
-
+```
+ ██████╗ ██████╗ ██╗     ██████╗ ██╗   ██╗
+██╔════╝██╔═████╗██║     ██╔══██╗╚██╗ ██╔╝
+██║     ██║██╔██║██║     ██║  ██║ ╚████╔╝ 
+██║     ████╔╝██║██║     ██║  ██║  ╚██╔╝  
+╚██████╗╚██████╔╝███████╗██████╔╝   ██║   
+ ╚═════╝ ╚═════╝ ╚══════╝╚═════╝    ╚═╝   
+```
 This Python script automates sending personalized emails to multiple recipients using Gmail SMTP.
 
 ## Required Files
